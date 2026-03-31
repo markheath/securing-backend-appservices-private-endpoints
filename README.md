@@ -2,7 +2,7 @@
 
 A working demo showing how to lock down a back-end Azure App Service so it's only accessible from a front-end App Service, using Private Endpoints and VNet Integration.
 
-This accompanies the blog post: [Securing Back-end App Service Web Apps with Private Endpoints](https://markheath.net/post/securing-backend-appservices-private-endpoints)
+This accompanies the blog post: [Securing Back-end App Service Web Apps with Private Endpoints](https://markheath.net/post/securing-backend-appservices-private-endpoints-2026)
 
 ## Architecture
 
@@ -43,4 +43,4 @@ az group delete -n SecureBackendDemo --yes --no-wait
 
 ## Cost
 
-The networking overhead is ~$8/month on top of the App Service Plan (B1). See the [blog post](https://markheath.net/post/securing-backend-appservices-private-endpoints) for a full breakdown.
+The networking overhead is ~$8/month on top of the App Service Plan (B1). See the [blog post](https://markheath.net/post/2026/3/31/securing-backend-appservices-private-endpoints) for a full breakdown.
