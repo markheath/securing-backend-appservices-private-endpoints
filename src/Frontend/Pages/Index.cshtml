@@ -1,0 +1,26 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Frontend Web App</h1>
+    <p>This page calls the backend API to fetch a greeting.</p>
+
+    @if (Model.GreetingMessage != null)
+    {
+        <div class="alert alert-success">
+            <strong>Backend says:</strong> @Model.GreetingMessage
+            <br />
+            <small>Timestamp: @Model.GreetingTimestamp</small>
+        </div>
+    }
+
+    @if (Model.ErrorMessage != null)
+    {
+        <div class="alert alert-danger">
+            <strong>Error:</strong> @Model.ErrorMessage
+        </div>
+    }
+</div>

@@ -1,0 +1,16 @@
+# Build outputs
+bin/
+obj/
+publish/
+
+# IDE
+.vs/
+*.user
+
+# Client-side libraries (restored by libman)
+src/Frontend/wwwroot/lib/
+
+# Project files not for sharing
+CLAUDE.md
+blog/
+.claude/
